@@ -1,0 +1,39 @@
+{
+  "_help": "إعدادات لوحة أسعار الطيران. عدّل الوجهات أو التواريخ هنا فقط. راجع README.md قسم (لوحة أسعار الطيران).",
+
+  "origin": { "iata": "BGW", "nameAr": "بغداد" },
+  "currency": "USD",
+
+  "duffel": {
+    "_help": "الحد الشهري لعمليات البحث في Duffel (أقل من 1500 حتى لا تُحتسب رسوم البحث الزائد). يُوزَّع تلقائياً على أيام الشهر.",
+    "monthlyCap": 1450,
+    "dailyHardMax": 60,
+    "dayOffsets": [7, 14, 30, 45, 60],
+    "cabinClass": "economy",
+    "maxConnections": 1,
+    "delayBetweenRequestsMs": 1200
+  },
+
+  "travelpayouts": {
+    "_help": "عدد الأشهر القادمة التي تُجلب لها أسعار تقريبية (الشهر الحالي + التالي = 2).",
+    "months": 2
+  },
+
+  "markup": {
+    "_help": "هامش ربح يُضاف على كل سعر معروض. type: fixed (مبلغ ثابت بالدولار) أو percent (نسبة مئوية).",
+    "type": "fixed",
+    "value": 0
+  },
+
+  "destinations": [
+    { "iata": "IST", "nameAr": "إسطنبول", "countryAr": "تركيا" },
+    { "iata": "DXB", "nameAr": "دبي", "countryAr": "الإمارات" },
+    { "iata": "MHD", "nameAr": "مشهد", "countryAr": "إيران" },
+    { "iata": "BEY", "nameAr": "بيروت", "countryAr": "لبنان" },
+    { "iata": "CAI", "nameAr": "القاهرة", "countryAr": "مصر" },
+    { "iata": "AMM", "nameAr": "عمّان", "countryAr": "الأردن" },
+    { "iata": "IKA", "nameAr": "طهران", "countryAr": "إيران" },
+    { "iata": "DOH", "nameAr": "الدوحة", "countryAr": "قطر" },
+    { "iata": "AYT", "nameAr": "أنطاليا", "countryAr": "تركيا" }
+  ]
+}

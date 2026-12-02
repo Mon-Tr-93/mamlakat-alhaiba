@@ -1,0 +1,10 @@
+# Local / editor files
+.DS_Store
+Thumbs.db
+.vscode/
+node_modules/
+*.log
+
+# Never commit secrets
+.env
+.env.*

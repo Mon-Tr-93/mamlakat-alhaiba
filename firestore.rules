@@ -1,0 +1,74 @@
+rules_version = '2';
+
+// قواعد حماية Firestore لموقع مملكة الهيبة
+// -----------------------------------------
+// 1) بدّل ADMIN_UID_HERE بالـ UID الخاص بحساب الإدارة
+//    (Firebase Console → Authentication → Users → عمود User UID).
+//    لأكثر من مدير: ['uid1', 'uid2'].
+// 2) الصق الملف كاملاً في: Firestore Database → Rules → Publish.
+//
+// ماذا تسمح هذه القواعد؟
+// - أي زائر يستطيع إنشاء طلب حجز جديد فقط، وبحقول وأطوال محددة وحالة "جديد".
+// - قراءة حجز واحد برقمه (get) مسموحة حتى تعمل صفحة "حجوزاتي"؛ الرقم عشوائي ولا يمكن تخمينه.
+// - عرض كل الحجوزات (list) وتعديل الحالة والحذف: للإدارة فقط.
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function isAdmin() {
+      return request.auth != null
+        && request.auth.uid in ['ADMIN_UID_HERE'];
+    }
+
+    function optionalString(m, key, maxLen) {
+      return !(key in m) || (m[key] is string && m[key].size() <= maxLen);
+    }
+
+    function validDetails(m) {
+      return m.keys().hasAll(['name', 'phone'])
+        && m.keys().hasOnly(['name', 'phone', 'item', 'from', 'to', 'date', 'back', 'persons', 'cls', 'notes'])
+        && m.name is string && m.name.size() > 0 && m.name.size() <= 100
+        && m.phone is string && m.phone.size() >= 7 && m.phone.size() <= 25
+        && optionalString(m, 'item', 150)
+        && optionalString(m, 'from', 80)
+        && optionalString(m, 'to', 80)
+        && optionalString(m, 'date', 10)
+        && optionalString(m, 'back', 10)
+        && optionalString(m, 'persons', 3)
+        && optionalString(m, 'cls', 30)
+        && optionalString(m, 'notes', 1000);
+    }
+
+    function validNewBooking() {
+      let d = request.resource.data;
+      return d.keys().hasAll(['ref', 'type', 'data', 'status', 'created', 'createdAt'])
+        && d.keys().hasOnly(['ref', 'type', 'data', 'status', 'created', 'createdAt'])
+        && d.ref is string && d.ref.matches('^MH-[0-9]{6}$')
+        && d.type in ['flight', 'hotel', 'tour', 'program', 'offer', 'other']
+        && d.status == 'جديد'
+        && d.created is string && d.created.size() <= 60
+        && d.createdAt == request.time
+        && d.data is map
+        && validDetails(d.data);
+    }
+
+    match /bookings/{bookingId} {
+      allow create: if bookingId.matches('^MH-[0-9]{6}-[a-z0-9]{8,16}$')
+        && validNewBooking();
+
+      allow get: if true;
+
+      allow list, delete: if isAdmin();
+
+      // الإدارة تغيّر الحالة فقط، وبقيم محددة.
+      allow update: if isAdmin()
+        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['status'])
+        && request.resource.data.status in ['جديد', 'قيد المعالجة', 'تم الحجز فعلياً', 'ملغي'];
+    }
+
+    // أي مجموعة أخرى مغلقة بالكامل.
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

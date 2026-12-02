@@ -1,0 +1,22 @@
+index.html
+tours.html
+flights.html
+hotels.html
+programs.html
+offers.html
+booking.html
+about.html
+contact.html
+admin.html
+style.css
+app.js
+firebase-config.js
+firestore.rules
+favicon.svg
+robots.txt
+README.md
+scripts/routes.json
+scripts/fetch-prices.mjs
+.github/workflows/daily-prices.yml
+data/prices.json                  (generated daily by the workflow)
+scripts/state/duffel-usage.json   (generated: monthly Duffel search counter)

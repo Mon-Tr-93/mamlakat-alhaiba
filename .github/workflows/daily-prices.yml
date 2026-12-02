@@ -1,0 +1,57 @@
+# Daily flight price board for flights.html
+# Runs every day at 04:00 Baghdad time, updates data/prices.json and the Duffel usage counter.
+# Secrets (Settings → Secrets and variables → Actions): DUFFEL_TOKEN, TRAVELPAYOUTS_TOKEN
+name: Daily flight prices
+
+on:
+  schedule:
+    - cron: "0 1 * * *"   # 01:00 UTC = 04:00 Baghdad
+  workflow_dispatch: {}     # manual run from the Actions tab (still respects the monthly cap)
+
+permissions:
+  contents: write
+
+# Never run two updates at the same time (protects the monthly search counter).
+concurrency:
+  group: daily-flight-prices
+  cancel-in-progress: false
+
+jobs:
+  update-prices:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Fetch prices
+        env:
+          DUFFEL_TOKEN: ${{ secrets.DUFFEL_TOKEN }}
+          TRAVELPAYOUTS_TOKEN: ${{ secrets.TRAVELPAYOUTS_TOKEN }}
+        run: node scripts/fetch-prices.mjs
+
+      # Always save the usage counter, even if the fetch step failed half way,
+      # so searches that were already sent are never forgotten.
+      - name: Commit updated prices and usage counter
+        if: always()
+        run: |
+          git config user.name "price-bot"
+          git config user.email "price-bot@users.noreply.github.com"
+          for file in data/prices.json scripts/state/duffel-usage.json; do
+            if [ -f "$file" ]; then git add "$file"; fi
+          done
+          if git diff --cached --quiet; then
+            echo "Nothing to commit."
+          else
+            git commit -m "Update flight prices $(TZ=Asia/Baghdad date +%F)"
+            # Retry in case the site was edited while this job was running.
+            for attempt in 1 2 3; do
+              if git pull --rebase && git push; then exit 0; fi
+              sleep 10
+            done
+            echo "::error::Could not push the usage counter — check the repository before the next run."
+            exit 1
+          fi

@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# admin.html is kept out of search results by its <meta name="robots" content="noindex, nofollow">.
+# It is intentionally NOT disallowed here, otherwise crawlers could never read that noindex tag.
