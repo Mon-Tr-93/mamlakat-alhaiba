@@ -959,6 +959,12 @@
             });
         }
 
+        // Show the "confirmed today" legend only when the board actually has live prices.
+        const liveLegend = $("#fares-legend-live");
+        if (liveLegend) {
+            liveLegend.hidden = !destinations.some((destination) => destination.fares.some((fare) => fare.source === "live"));
+        }
+
         renderTabs();
         renderFares();
         section.hidden = false;
