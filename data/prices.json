@@ -1,0 +1,1002 @@
+{
+  "generatedAt": "2026-12-02T20:27:08.175Z",
+  "generatedDate": "2026-12-02",
+  "currency": "USD",
+  "origin": {
+    "iata": "BGW",
+    "nameAr": "بغداد"
+  },
+  "duffelMode": "off",
+  "travelpayoutsOk": true,
+  "destinations": [
+    {
+      "iata": "IST",
+      "nameAr": "إسطنبول",
+      "countryAr": "تركيا",
+      "fares": [
+        {
+          "date": "2026-12-03",
+          "price": 205,
+          "currency": "USD",
+          "source": "approx",
+          "airline": "IF",
+          "airlineName": "",
+          "stops": 0
+        },
+        {
+          "date": "2026-12-04",
+          "price": 158,
+          "currency": "USD",
+          "source": "approx",
+          "airline": "PC",
+          "airlineName": "",
+          "stops": 0
+        },
+        {
+          "date": "2026-12-05",
+          "price": 157,
+          "currency": "USD",
+          "source": "approx",
+          "airline": "PC",
+          "airlineName": "",
+          "stops": 0
+        },
+        {
+          "date": "2026-12-06",
+          "price": 153,
+          "currency": "USD",
+          "source": "approx",
+          "airline": "PC",
+          "airlineName": "",
+          "stops": 0
+        },
+        {
+          "date": "2026-12-08",
+          "price": 154,
+          "currency": "USD",
+          "source": "approx",
+          "airline": "PC",
+          "airlineName": "",
+          "stops": 0
+        },
+        {
+          "date": "2026-12-09",
+          "price": 122,
+          "currency": "USD",
+          "source": "approx",
+          "airline": "VF",
+          "airlineName": "",
+          "stops": 0
+        },
+        {
+          "date": "2026-12-10",
+          "price": 177,
+          "currency": "USD",
+          "source": "approx",
+          "airline": "PC",
+          "airlineName": "",
+          "stops": 0
+        },
+        {
+          "date": "2026-12-11",
+          "price": 144,
+          "currency": "USD",
+          "source": "approx",
+          "airline": "PC",
+          "airlineName": "",
+          "stops": 0
+        },
+        {
+          "date": "2026-12-12",
+          "price": 130,
+          "currency": "USD",
+          "source": "approx",
+          "airline": "VF",
+          "airlineName": "",
+          "stops": 0
+        },
+        {
+          "date": "2026-12-13",
+          "price": 130,
+          "currency": "USD",
+          "source": "approx",
+          "airline": "VF",
+          "airlineName": "",
+          "stops": 0
+        },
+        {
+          "date": "2026-12-14",
+          "price": 127,
+          "currency": "USD",
+          "source": "approx",
+          "airline": "VF",
+          "airlineName": "",
+          "stops": 0
+        },
+        {
+          "date": "2026-12-15",
+          "price": 136,
+          "currency": "USD",
+          "source": "approx",
+          "airline": "VF",
+          "airlineName": "",
+          "stops": 0
+        },
+        {
+          "date": "2026-12-17",
+          "price": 108,
+          "currency": "USD",
+          "source": "approx",
+          "airline": "PC",
+          "airlineName": "",
+          "stops": 0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 114,
+          "currency": "USD",
+          "source": "approx",
+          "airline": "VF",
+          "airlineName": "",
+          "stops": 0
+        },
+        {
+          "date": "2026-12-19",
+          "price": 115,
+          "currency": "USD",
+          "source": "approx",
+          "airline": "VF",
+          "airlineName": "",
+          "stops": 0
+        },
+        {
+          "date": "2026-12-20",
+          "price": 99,
+          "currency": "USD",
+          "source": "approx",
+          "airline": "VF",
+          "airlineName": "",
+          "stops": 0
+        },
+        {
+          "date": "2026-12-21",
+          "price": 95,
+          "currency": "USD",
+          "source": "approx",
+          "airline": "VF",
+          "airlineName": "",
+          "stops": 0
+        },
+        {
+          "date": "2026-12-23",
+          "price": 111,
+          "currency": "USD",
+          "source": "approx",
+          "airline": "VF",
+          "airlineName": "",
+          "stops": 0
+        },
+        {
+          "date": "2026-12-24",
+          "price": 94,
+          "currency": "USD",
+          "source": "approx",
+          "airline": "VF",
+          "airlineName": "",
+          "stops": 0
+        },
+        {
+          "date": "2026-12-30",
+          "price": 161,
+          "currency": "USD",
+          "source": "approx",
+          "airline": "VF",
+          "airlineName": "",
+          "stops": 0
+        },
+        {
+          "date": "2027-01-02",
+          "price": 201,
+          "currency": "USD",
+          "source": "approx",
+          "airline": "PC",
+          "airlineName": "",
+          "stops": 1
+        },
+        {
+          "date": "2027-01-04",
+          "price": 101,
+          "currency": "USD",
+          "source": "approx",
+          "airline": "VF",
+          "airlineName": "",
+          "stops": 0
+        },
+        {
+          "date": "2027-01-05",
+          "price": 168,
+          "currency": "USD",
+          "source": "approx",
+          "airline": "IF",
+          "airlineName": "",
+          "stops": 0
+        },
+        {
+          "date": "2027-01-06",
+          "price": 161,
+          "currency": "USD",
+          "source": "approx",
+          "airline": "VF",
+          "airlineName": "",
+          "stops": 0
+        },
+        {
+          "date": "2027-01-10",
+          "price": 182,
+          "currency": "USD",
+          "source": "approx",
+          "airline": "IF",
+          "airlineName": "",
+          "stops": 0
+        },
+        {
+          "date": "2027-01-12",
+          "price": 165,
+          "currency": "USD",
+          "source": "approx",
+          "airline": "VF",
+          "airlineName": "",
+          "stops": 0
+        },
+        {
+          "date": "2027-01-15",
+          "price": 101,
+          "currency": "USD",
+          "source": "approx",
+          "airline": "VF",
+          "airlineName": "",
+          "stops": 0
+        },
+        {
+          "date": "2027-01-16",
+          "price": 99,
+          "currency": "USD",
+          "source": "approx",
+          "airline": "VF",
+          "airlineName": "",
+          "stops": 0
+        },
+        {
+          "date": "2027-01-17",
+          "price": 100,
+          "currency": "USD",
+          "source": "approx",
+          "airline": "VF",
+          "airlineName": "",
+          "stops": 0
+        },
+        {
+          "date": "2027-01-18",
+          "price": 95,
+          "currency": "USD",
+          "source": "approx",
+          "airline": "PC",
+          "airlineName": "",
+          "stops": 0
+        },
+        {
+          "date": "2027-01-19",
+          "price": 100,
+          "currency": "USD",
+          "source": "approx",
+          "airline": "VF",
+          "airlineName": "",
+          "stops": 0
+        },
+        {
+          "date": "2027-01-20",
+          "price": 96,
+          "currency": "USD",
+          "source": "approx",
+          "airline": "PC",
+          "airlineName": "",
+          "stops": 0
+        },
+        {
+          "date": "2027-01-21",
+          "price": 100,
+          "currency": "USD",
+          "source": "approx",
+          "airline": "VF",
+          "airlineName": "",
+          "stops": 0
+        },
+        {
+          "date": "2027-01-22",
+          "price": 96,
+          "currency": "USD",
+          "source": "approx",
+          "airline": "PC",
+          "airlineName": "",
+          "stops": 0
+        },
+        {
+          "date": "2027-01-23",
+          "price": 98,
+          "currency": "USD",
+          "source": "approx",
+          "airline": "VF",
+          "airlineName": "",
+          "stops": 0
+        },
+        {
+          "date": "2027-01-24",
+          "price": 96,
+          "currency": "USD",
+          "source": "approx",
+          "airline": "PC",
+          "airlineName": "",
+          "stops": 0
+        },
+        {
+          "date": "2027-01-25",
+          "price": 86,
+          "currency": "USD",
+          "source": "approx",
+          "airline": "VF",
+          "airlineName": "",
+          "stops": 0
+        },
+        {
+          "date": "2027-01-26",
+          "price": 90,
+          "currency": "USD",
+          "source": "approx",
+          "airline": "VF",
+          "airlineName": "",
+          "stops": 0
+        },
+        {
+          "date": "2027-01-27",
+          "price": 100,
+          "currency": "USD",
+          "source": "approx",
+          "airline": "VF",
+          "airlineName": "",
+          "stops": 0
+        },
+        {
+          "date": "2027-01-28",
+          "price": 87,
+          "currency": "USD",
+          "source": "approx",
+          "airline": "VF",
+          "airlineName": "",
+          "stops": 0
+        },
+        {
+          "date": "2027-01-29",
+          "price": 101,
+          "currency": "USD",
+          "source": "approx",
+          "airline": "PC",
+          "airlineName": "",
+          "stops": 0
+        }
+      ]
+    },
+    {
+      "iata": "DXB",
+      "nameAr": "دبي",
+      "countryAr": "الإمارات",
+      "fares": [
+        {
+          "date": "2026-12-03",
+          "price": 187,
+          "currency": "USD",
+          "source": "approx",
+          "airline": "G9",
+          "airlineName": "",
+          "stops": 0
+        },
+        {
+          "date": "2026-12-04",
+          "price": 177,
+          "currency": "USD",
+          "source": "approx",
+          "airline": "G9",
+          "airlineName": "",
+          "stops": 0
+        },
+        {
+          "date": "2026-12-05",
+          "price": 168,
+          "currency": "USD",
+          "source": "approx",
+          "airline": "G9",
+          "airlineName": "",
+          "stops": 0
+        },
+        {
+          "date": "2026-12-06",
+          "price": 181,
+          "currency": "USD",
+          "source": "approx",
+          "airline": "G9",
+          "airlineName": "",
+          "stops": 0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 164,
+          "currency": "USD",
+          "source": "approx",
+          "airline": "G9",
+          "airlineName": "",
+          "stops": 0
+        },
+        {
+          "date": "2026-12-08",
+          "price": 164,
+          "currency": "USD",
+          "source": "approx",
+          "airline": "G9",
+          "airlineName": "",
+          "stops": 0
+        },
+        {
+          "date": "2026-12-09",
+          "price": 164,
+          "currency": "USD",
+          "source": "approx",
+          "airline": "G9",
+          "airlineName": "",
+          "stops": 0
+        },
+        {
+          "date": "2026-12-10",
+          "price": 164,
+          "currency": "USD",
+          "source": "approx",
+          "airline": "G9",
+          "airlineName": "",
+          "stops": 0
+        },
+        {
+          "date": "2026-12-11",
+          "price": 165,
+          "currency": "USD",
+          "source": "approx",
+          "airline": "G9",
+          "airlineName": "",
+          "stops": 0
+        },
+        {
+          "date": "2026-12-12",
+          "price": 165,
+          "currency": "USD",
+          "source": "approx",
+          "airline": "G9",
+          "airlineName": "",
+          "stops": 0
+        },
+        {
+          "date": "2026-12-13",
+          "price": 165,
+          "currency": "USD",
+          "source": "approx",
+          "airline": "G9",
+          "airlineName": "",
+          "stops": 0
+        },
+        {
+          "date": "2026-12-14",
+          "price": 164,
+          "currency": "USD",
+          "source": "approx",
+          "airline": "G9",
+          "airlineName": "",
+          "stops": 0
+        },
+        {
+          "date": "2026-12-15",
+          "price": 164,
+          "currency": "USD",
+          "source": "approx",
+          "airline": "G9",
+          "airlineName": "",
+          "stops": 0
+        },
+        {
+          "date": "2026-12-16",
+          "price": 164,
+          "currency": "USD",
+          "source": "approx",
+          "airline": "G9",
+          "airlineName": "",
+          "stops": 0
+        },
+        {
+          "date": "2026-12-17",
+          "price": 164,
+          "currency": "USD",
+          "source": "approx",
+          "airline": "G9",
+          "airlineName": "",
+          "stops": 0
+        },
+        {
+          "date": "2026-12-18",
+          "price": 175,
+          "currency": "USD",
+          "source": "approx",
+          "airline": "G9",
+          "airlineName": "",
+          "stops": 0
+        },
+        {
+          "date": "2026-12-19",
+          "price": 165,
+          "currency": "USD",
+          "source": "approx",
+          "airline": "G9",
+          "airlineName": "",
+          "stops": 0
+        },
+        {
+          "date": "2026-12-20",
+          "price": 165,
+          "currency": "USD",
+          "source": "approx",
+          "airline": "G9",
+          "airlineName": "",
+          "stops": 0
+        },
+        {
+          "date": "2026-12-21",
+          "price": 164,
+          "currency": "USD",
+          "source": "approx",
+          "airline": "G9",
+          "airlineName": "",
+          "stops": 0
+        },
+        {
+          "date": "2026-12-22",
+          "price": 164,
+          "currency": "USD",
+          "source": "approx",
+          "airline": "G9",
+          "airlineName": "",
+          "stops": 0
+        },
+        {
+          "date": "2026-12-23",
+          "price": 164,
+          "currency": "USD",
+          "source": "approx",
+          "airline": "G9",
+          "airlineName": "",
+          "stops": 0
+        },
+        {
+          "date": "2026-12-24",
+          "price": 184,
+          "currency": "USD",
+          "source": "approx",
+          "airline": "G9",
+          "airlineName": "",
+          "stops": 0
+        },
+        {
+          "date": "2026-12-25",
+          "price": 186,
+          "currency": "USD",
+          "source": "approx",
+          "airline": "G9",
+          "airlineName": "",
+          "stops": 0
+        },
+        {
+          "date": "2026-12-26",
+          "price": 186,
+          "currency": "USD",
+          "source": "approx",
+          "airline": "G9",
+          "airlineName": "",
+          "stops": 0
+        },
+        {
+          "date": "2026-12-27",
+          "price": 186,
+          "currency": "USD",
+          "source": "approx",
+          "airline": "G9",
+          "airlineName": "",
+          "stops": 0
+        },
+        {
+          "date": "2026-12-28",
+          "price": 184,
+          "currency": "USD",
+          "source": "approx",
+          "airline": "G9",
+          "airlineName": "",
+          "stops": 0
+        },
+        {
+          "date": "2026-12-29",
+          "price": 184,
+          "currency": "USD",
+          "source": "approx",
+          "airline": "G9",
+          "airlineName": "",
+          "stops": 0
+        },
+        {
+          "date": "2026-12-30",
+          "price": 164,
+          "currency": "USD",
+          "source": "approx",
+          "airline": "G9",
+          "airlineName": "",
+          "stops": 0
+        },
+        {
+          "date": "2026-12-31",
+          "price": 164,
+          "currency": "USD",
+          "source": "approx",
+          "airline": "G9",
+          "airlineName": "",
+          "stops": 0
+        },
+        {
+          "date": "2027-01-18",
+          "price": 176,
+          "currency": "USD",
+          "source": "approx",
+          "airline": "G9",
+          "airlineName": "",
+          "stops": 0
+        }
+      ]
+    },
+    {
+      "iata": "MHD",
+      "nameAr": "مشهد",
+      "countryAr": "إيران",
+      "fares": []
+    },
+    {
+      "iata": "BEY",
+      "nameAr": "بيروت",
+      "countryAr": "لبنان",
+      "fares": [
+        {
+          "date": "2026-12-22",
+          "price": 165,
+          "currency": "USD",
+          "source": "approx",
+          "airline": "RJ",
+          "airlineName": "",
+          "stops": 1
+        },
+        {
+          "date": "2026-12-23",
+          "price": 165,
+          "currency": "USD",
+          "source": "approx",
+          "airline": "RJ",
+          "airlineName": "",
+          "stops": 1
+        },
+        {
+          "date": "2026-12-24",
+          "price": 156,
+          "currency": "USD",
+          "source": "approx",
+          "airline": "ME",
+          "airlineName": "",
+          "stops": 0
+        },
+        {
+          "date": "2027-01-23",
+          "price": 117,
+          "currency": "USD",
+          "source": "approx",
+          "airline": "ME",
+          "airlineName": "",
+          "stops": 0
+        },
+        {
+          "date": "2027-01-24",
+          "price": 134,
+          "currency": "USD",
+          "source": "approx",
+          "airline": "ME",
+          "airlineName": "",
+          "stops": 0
+        },
+        {
+          "date": "2027-01-25",
+          "price": 135,
+          "currency": "USD",
+          "source": "approx",
+          "airline": "ME",
+          "airlineName": "",
+          "stops": 0
+        }
+      ]
+    },
+    {
+      "iata": "CAI",
+      "nameAr": "القاهرة",
+      "countryAr": "مصر",
+      "fares": [
+        {
+          "date": "2026-12-07",
+          "price": 185,
+          "currency": "USD",
+          "source": "approx",
+          "airline": "RJ",
+          "airlineName": "",
+          "stops": 1
+        },
+        {
+          "date": "2026-12-08",
+          "price": 191,
+          "currency": "USD",
+          "source": "approx",
+          "airline": "RJ",
+          "airlineName": "",
+          "stops": 1
+        },
+        {
+          "date": "2026-12-10",
+          "price": 191,
+          "currency": "USD",
+          "source": "approx",
+          "airline": "RJ",
+          "airlineName": "",
+          "stops": 1
+        },
+        {
+          "date": "2026-12-24",
+          "price": 183,
+          "currency": "USD",
+          "source": "approx",
+          "airline": "SM",
+          "airlineName": "",
+          "stops": 1
+        },
+        {
+          "date": "2026-12-25",
+          "price": 148,
+          "currency": "USD",
+          "source": "approx",
+          "airline": "SM",
+          "airlineName": "",
+          "stops": 1
+        },
+        {
+          "date": "2027-01-14",
+          "price": 147,
+          "currency": "USD",
+          "source": "approx",
+          "airline": "SM",
+          "airlineName": "",
+          "stops": 1
+        }
+      ]
+    },
+    {
+      "iata": "AMM",
+      "nameAr": "عمّان",
+      "countryAr": "الأردن",
+      "fares": [
+        {
+          "date": "2026-12-07",
+          "price": 177,
+          "currency": "USD",
+          "source": "approx",
+          "airline": "RJ",
+          "airlineName": "",
+          "stops": 0
+        },
+        {
+          "date": "2026-12-08",
+          "price": 141,
+          "currency": "USD",
+          "source": "approx",
+          "airline": "RJ",
+          "airlineName": "",
+          "stops": 0
+        },
+        {
+          "date": "2026-12-09",
+          "price": 141,
+          "currency": "USD",
+          "source": "approx",
+          "airline": "RJ",
+          "airlineName": "",
+          "stops": 0
+        },
+        {
+          "date": "2026-12-16",
+          "price": 178,
+          "currency": "USD",
+          "source": "approx",
+          "airline": "RJ",
+          "airlineName": "",
+          "stops": 0
+        },
+        {
+          "date": "2026-12-21",
+          "price": 177,
+          "currency": "USD",
+          "source": "approx",
+          "airline": "RJ",
+          "airlineName": "",
+          "stops": 0
+        },
+        {
+          "date": "2026-12-23",
+          "price": 177,
+          "currency": "USD",
+          "source": "approx",
+          "airline": "RJ",
+          "airlineName": "",
+          "stops": 0
+        },
+        {
+          "date": "2026-12-24",
+          "price": 177,
+          "currency": "USD",
+          "source": "approx",
+          "airline": "RJ",
+          "airlineName": "",
+          "stops": 0
+        },
+        {
+          "date": "2026-12-28",
+          "price": 212,
+          "currency": "USD",
+          "source": "approx",
+          "airline": "RJ",
+          "airlineName": "",
+          "stops": 0
+        }
+      ]
+    },
+    {
+      "iata": "IKA",
+      "nameAr": "طهران",
+      "countryAr": "إيران",
+      "fares": [
+        {
+          "date": "2026-12-06",
+          "price": 438,
+          "currency": "USD",
+          "source": "approx",
+          "airline": "TK",
+          "airlineName": "",
+          "stops": 1
+        },
+        {
+          "date": "2026-12-09",
+          "price": 787,
+          "currency": "USD",
+          "source": "approx",
+          "airline": "MS",
+          "airlineName": "",
+          "stops": 2
+        },
+        {
+          "date": "2026-12-14",
+          "price": 280,
+          "currency": "USD",
+          "source": "approx",
+          "airline": "PC",
+          "airlineName": "",
+          "stops": 1
+        },
+        {
+          "date": "2026-12-15",
+          "price": 288,
+          "currency": "USD",
+          "source": "approx",
+          "airline": "PC",
+          "airlineName": "",
+          "stops": 1
+        }
+      ]
+    },
+    {
+      "iata": "DOH",
+      "nameAr": "الدوحة",
+      "countryAr": "قطر",
+      "fares": [
+        {
+          "date": "2026-12-12",
+          "price": 243,
+          "currency": "USD",
+          "source": "approx",
+          "airline": "G9",
+          "airlineName": "",
+          "stops": 1
+        },
+        {
+          "date": "2026-12-13",
+          "price": 246,
+          "currency": "USD",
+          "source": "approx",
+          "airline": "G9",
+          "airlineName": "",
+          "stops": 1
+        },
+        {
+          "date": "2026-12-16",
+          "price": 247,
+          "currency": "USD",
+          "source": "approx",
+          "airline": "G9",
+          "airlineName": "",
+          "stops": 1
+        },
+        {
+          "date": "2026-12-18",
+          "price": 276,
+          "currency": "USD",
+          "source": "approx",
+          "airline": "G9",
+          "airlineName": "",
+          "stops": 1
+        },
+        {
+          "date": "2026-12-19",
+          "price": 274,
+          "currency": "USD",
+          "source": "approx",
+          "airline": "G9",
+          "airlineName": "",
+          "stops": 1
+        },
+        {
+          "date": "2027-01-10",
+          "price": 242,
+          "currency": "USD",
+          "source": "approx",
+          "airline": "G9",
+          "airlineName": "",
+          "stops": 1
+        }
+      ]
+    },
+    {
+      "iata": "AYT",
+      "nameAr": "أنطاليا",
+      "countryAr": "تركيا",
+      "fares": [
+        {
+          "date": "2027-01-13",
+          "price": 205,
+          "currency": "USD",
+          "source": "approx",
+          "airline": "VF",
+          "airlineName": "",
+          "stops": 1
+        },
+        {
+          "date": "2027-01-14",
+          "price": 191,
+          "currency": "USD",
+          "source": "approx",
+          "airline": "VF",
+          "airlineName": "",
+          "stops": 1
+        }
+      ]
+    }
+  ]
+}
