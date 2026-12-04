@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-02T20:27:08.175Z",
-  "generatedDate": "2026-12-02",
+  "generatedAt": "2026-12-04T01:39:02.647Z",
+  "generatedDate": "2026-12-04",
   "currency": "USD",
   "origin": {
     "iata": "BGW",
@@ -15,26 +15,8 @@
       "countryAr": "تركيا",
       "fares": [
         {
-          "date": "2026-12-03",
-          "price": 205,
-          "currency": "USD",
-          "source": "approx",
-          "airline": "IF",
-          "airlineName": "",
-          "stops": 0
-        },
-        {
-          "date": "2026-12-04",
-          "price": 158,
-          "currency": "USD",
-          "source": "approx",
-          "airline": "PC",
-          "airlineName": "",
-          "stops": 0
-        },
-        {
           "date": "2026-12-05",
-          "price": 157,
+          "price": 158,
           "currency": "USD",
           "source": "approx",
           "airline": "PC",
@@ -124,7 +106,7 @@
         },
         {
           "date": "2026-12-17",
-          "price": 108,
+          "price": 118,
           "currency": "USD",
           "source": "approx",
           "airline": "PC",
@@ -133,7 +115,7 @@
         },
         {
           "date": "2026-12-18",
-          "price": 114,
+          "price": 115,
           "currency": "USD",
           "source": "approx",
           "airline": "VF",
@@ -151,7 +133,7 @@
         },
         {
           "date": "2026-12-20",
-          "price": 99,
+          "price": 117,
           "currency": "USD",
           "source": "approx",
           "airline": "VF",
@@ -160,7 +142,7 @@
         },
         {
           "date": "2026-12-21",
-          "price": 95,
+          "price": 115,
           "currency": "USD",
           "source": "approx",
           "airline": "VF",
@@ -178,7 +160,25 @@
         },
         {
           "date": "2026-12-24",
-          "price": 94,
+          "price": 120,
+          "currency": "USD",
+          "source": "approx",
+          "airline": "PC",
+          "airlineName": "",
+          "stops": 0
+        },
+        {
+          "date": "2026-12-29",
+          "price": 141,
+          "currency": "USD",
+          "source": "approx",
+          "airline": "PC",
+          "airlineName": "",
+          "stops": 0
+        },
+        {
+          "date": "2026-12-30",
+          "price": 169,
           "currency": "USD",
           "source": "approx",
           "airline": "VF",
@@ -186,11 +186,11 @@
           "stops": 0
         },
         {
-          "date": "2026-12-30",
-          "price": 161,
+          "date": "2026-12-31",
+          "price": 220,
           "currency": "USD",
           "source": "approx",
-          "airline": "VF",
+          "airline": "IF",
           "airlineName": "",
           "stops": 0
         },
@@ -223,7 +223,7 @@
         },
         {
           "date": "2027-01-06",
-          "price": 161,
+          "price": 165,
           "currency": "USD",
           "source": "approx",
           "airline": "VF",
@@ -249,8 +249,8 @@
           "stops": 0
         },
         {
-          "date": "2027-01-15",
-          "price": 101,
+          "date": "2027-01-13",
+          "price": 148,
           "currency": "USD",
           "source": "approx",
           "airline": "VF",
@@ -258,8 +258,17 @@
           "stops": 0
         },
         {
+          "date": "2027-01-15",
+          "price": 139,
+          "currency": "USD",
+          "source": "approx",
+          "airline": "PC",
+          "airlineName": "",
+          "stops": 0
+        },
+        {
           "date": "2027-01-16",
-          "price": 99,
+          "price": 100,
           "currency": "USD",
           "source": "approx",
           "airline": "VF",
@@ -277,7 +286,7 @@
         },
         {
           "date": "2027-01-18",
-          "price": 95,
+          "price": 98,
           "currency": "USD",
           "source": "approx",
           "airline": "PC",
@@ -391,15 +400,6 @@
       "countryAr": "الإمارات",
       "fares": [
         {
-          "date": "2026-12-03",
-          "price": 187,
-          "currency": "USD",
-          "source": "approx",
-          "airline": "G9",
-          "airlineName": "",
-          "stops": 0
-        },
-        {
           "date": "2026-12-04",
           "price": 177,
           "currency": "USD",
@@ -428,7 +428,7 @@
         },
         {
           "date": "2026-12-07",
-          "price": 164,
+          "price": 177,
           "currency": "USD",
           "source": "approx",
           "airline": "G9",
@@ -674,26 +674,17 @@
       "countryAr": "لبنان",
       "fares": [
         {
-          "date": "2026-12-22",
-          "price": 165,
+          "date": "2026-12-29",
+          "price": 191,
           "currency": "USD",
           "source": "approx",
-          "airline": "RJ",
+          "airline": "ME",
           "airlineName": "",
-          "stops": 1
+          "stops": 0
         },
         {
-          "date": "2026-12-23",
-          "price": 165,
-          "currency": "USD",
-          "source": "approx",
-          "airline": "RJ",
-          "airlineName": "",
-          "stops": 1
-        },
-        {
-          "date": "2026-12-24",
-          "price": 156,
+          "date": "2026-12-31",
+          "price": 147,
           "currency": "USD",
           "source": "approx",
           "airline": "ME",
@@ -762,6 +753,15 @@
           "stops": 1
         },
         {
+          "date": "2026-12-16",
+          "price": 185,
+          "currency": "USD",
+          "source": "approx",
+          "airline": "RJ",
+          "airlineName": "",
+          "stops": 1
+        },
+        {
           "date": "2026-12-24",
           "price": 183,
           "currency": "USD",
@@ -796,15 +796,6 @@
       "countryAr": "الأردن",
       "fares": [
         {
-          "date": "2026-12-07",
-          "price": 177,
-          "currency": "USD",
-          "source": "approx",
-          "airline": "RJ",
-          "airlineName": "",
-          "stops": 0
-        },
-        {
           "date": "2026-12-08",
           "price": 141,
           "currency": "USD",
@@ -830,42 +821,6 @@
           "airline": "RJ",
           "airlineName": "",
           "stops": 0
-        },
-        {
-          "date": "2026-12-21",
-          "price": 177,
-          "currency": "USD",
-          "source": "approx",
-          "airline": "RJ",
-          "airlineName": "",
-          "stops": 0
-        },
-        {
-          "date": "2026-12-23",
-          "price": 177,
-          "currency": "USD",
-          "source": "approx",
-          "airline": "RJ",
-          "airlineName": "",
-          "stops": 0
-        },
-        {
-          "date": "2026-12-24",
-          "price": 177,
-          "currency": "USD",
-          "source": "approx",
-          "airline": "RJ",
-          "airlineName": "",
-          "stops": 0
-        },
-        {
-          "date": "2026-12-28",
-          "price": 212,
-          "currency": "USD",
-          "source": "approx",
-          "airline": "RJ",
-          "airlineName": "",
-          "stops": 0
         }
       ]
     },
@@ -874,15 +829,6 @@
       "nameAr": "طهران",
       "countryAr": "إيران",
       "fares": [
-        {
-          "date": "2026-12-06",
-          "price": 438,
-          "currency": "USD",
-          "source": "approx",
-          "airline": "TK",
-          "airlineName": "",
-          "stops": 1
-        },
         {
           "date": "2026-12-09",
           "price": 787,
@@ -963,8 +909,8 @@
           "stops": 1
         },
         {
-          "date": "2027-01-10",
-          "price": 242,
+          "date": "2026-12-30",
+          "price": 273,
           "currency": "USD",
           "source": "approx",
           "airline": "G9",
@@ -980,7 +926,7 @@
       "fares": [
         {
           "date": "2027-01-13",
-          "price": 205,
+          "price": 177,
           "currency": "USD",
           "source": "approx",
           "airline": "VF",
